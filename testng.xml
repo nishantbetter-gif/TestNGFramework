@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParaBankV1">
+  <test name="BankingAppChrome Test">
+  <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="ParaBank.testCases.TC_RegistrationTest_V1"/>
+      <class name="ParaBank.testCases.TC_LoginTest_V1"/>
+    </classes>
+  </test> <!-- Test -->
+  <test name="BankingAppFireFox Test">
+  <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="ParaBank.testCases.TC_RegistrationTest_V1"/>
+      <class name="ParaBank.testCases.TC_LoginTest_V1"/>
+    </classes>
+  </test> <!-- Test -->
+  <test name="BankingAppIE Test">
+  <parameter name="browser" value="edge"/>
+    <classes>
+      <class name="ParaBank.testCases.TC_RegistrationTest_V1"/>
+      <class name="ParaBank.testCases.TC_LoginTest_V1"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

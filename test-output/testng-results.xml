@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-29T16:32:35 IST" name="ParaBankV1" finished-at="2026-01-29T16:35:25 IST" duration-ms="170041">
+    <groups>
+    </groups>
+    <test started-at="2026-01-29T16:32:35 IST" name="BankingAppChrome Test" finished-at="2026-01-29T16:33:24 IST" duration-ms="48777">
+      <class name="ParaBank.testCases.TC_LoginTest_V1">
+        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:ParaBank.testCases.TC_LoginTest_V1@1573f9fc]" started-at="2026-01-29T16:33:17 IST" name="Setup" finished-at="2026-01-29T16:33:23 IST" duration-ms="6532" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="LoginVerification()[pri:0, instance:ParaBank.testCases.TC_LoginTest_V1@1573f9fc]" started-at="2026-01-29T16:33:23 IST" name="LoginVerification" finished-at="2026-01-29T16:33:24 IST" duration-ms="820" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginVerification -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:ParaBank.testCases.TC_LoginTest_V1@1573f9fc]" started-at="2026-01-29T16:33:24 IST" name="TearDown" finished-at="2026-01-29T16:33:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- ParaBank.testCases.TC_LoginTest_V1 -->
+      <class name="ParaBank.testCases.TC_RegistrationTest_V1">
+        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:ParaBank.testCases.TC_RegistrationTest_V1@4c402120]" started-at="2026-01-29T16:32:35 IST" name="Setup" finished-at="2026-01-29T16:33:13 IST" duration-ms="37580" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="RegistrationTest()[pri:0, instance:ParaBank.testCases.TC_RegistrationTest_V1@4c402120]" started-at="2026-01-29T16:33:13 IST" name="RegistrationTest" finished-at="2026-01-29T16:33:17 IST" duration-ms="3636" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegistrationTest -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:ParaBank.testCases.TC_RegistrationTest_V1@4c402120]" started-at="2026-01-29T16:33:17 IST" name="TearDown" finished-at="2026-01-29T16:33:17 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- ParaBank.testCases.TC_RegistrationTest_V1 -->
+    </test> <!-- BankingAppChrome Test -->
+    <test started-at="2026-01-29T16:33:24 IST" name="BankingAppFireFox Test" finished-at="2026-01-29T16:34:02 IST" duration-ms="37463">
+      <class name="ParaBank.testCases.TC_LoginTest_V1">
+        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:ParaBank.testCases.TC_LoginTest_V1@5dda768f]" started-at="2026-01-29T16:33:47 IST" name="Setup" finished-at="2026-01-29T16:34:00 IST" duration-ms="13323" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="LoginVerification()[pri:0, instance:ParaBank.testCases.TC_LoginTest_V1@5dda768f]" started-at="2026-01-29T16:34:00 IST" name="LoginVerification" finished-at="2026-01-29T16:34:02 IST" duration-ms="1395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginVerification -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:ParaBank.testCases.TC_LoginTest_V1@5dda768f]" started-at="2026-01-29T16:34:02 IST" name="TearDown" finished-at="2026-01-29T16:34:02 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- ParaBank.testCases.TC_LoginTest_V1 -->
+      <class name="ParaBank.testCases.TC_RegistrationTest_V1">
+        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:ParaBank.testCases.TC_RegistrationTest_V1@1ce24091]" started-at="2026-01-29T16:33:24 IST" name="Setup" finished-at="2026-01-29T16:33:44 IST" duration-ms="19425" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="RegistrationTest()[pri:0, instance:ParaBank.testCases.TC_RegistrationTest_V1@1ce24091]" started-at="2026-01-29T16:33:44 IST" name="RegistrationTest" finished-at="2026-01-29T16:33:47 IST" duration-ms="3314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegistrationTest -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:ParaBank.testCases.TC_RegistrationTest_V1@1ce24091]" started-at="2026-01-29T16:33:47 IST" name="TearDown" finished-at="2026-01-29T16:33:47 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- ParaBank.testCases.TC_RegistrationTest_V1 -->
+    </test> <!-- BankingAppFireFox Test -->
+    <test started-at="2026-01-29T16:34:02 IST" name="BankingAppIE Test" finished-at="2026-01-29T16:35:25 IST" duration-ms="83647">
+      <class name="ParaBank.testCases.TC_LoginTest_V1">
+        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:ParaBank.testCases.TC_LoginTest_V1@2aceadd4]" started-at="2026-01-29T16:35:09 IST" name="Setup" finished-at="2026-01-29T16:35:25 IST" duration-ms="15787" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="LoginVerification()[pri:0, instance:ParaBank.testCases.TC_LoginTest_V1@2aceadd4]" started-at="2026-01-29T16:35:25 IST" name="LoginVerification" finished-at="2026-01-29T16:35:25 IST" duration-ms="609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginVerification -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:ParaBank.testCases.TC_LoginTest_V1@2aceadd4]" started-at="2026-01-29T16:35:25 IST" name="TearDown" finished-at="2026-01-29T16:35:25 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- ParaBank.testCases.TC_LoginTest_V1 -->
+      <class name="ParaBank.testCases.TC_RegistrationTest_V1">
+        <test-method is-config="true" signature="Setup(java.lang.String)[pri:0, instance:ParaBank.testCases.TC_RegistrationTest_V1@24269709]" started-at="2026-01-29T16:34:02 IST" name="Setup" finished-at="2026-01-29T16:35:06 IST" duration-ms="64802" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="RegistrationTest()[pri:0, instance:ParaBank.testCases.TC_RegistrationTest_V1@24269709]" started-at="2026-01-29T16:35:06 IST" name="RegistrationTest" finished-at="2026-01-29T16:35:09 IST" duration-ms="2437" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegistrationTest -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:ParaBank.testCases.TC_RegistrationTest_V1@24269709]" started-at="2026-01-29T16:35:09 IST" name="TearDown" finished-at="2026-01-29T16:35:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- ParaBank.testCases.TC_RegistrationTest_V1 -->
+    </test> <!-- BankingAppIE Test -->
+  </suite> <!-- ParaBankV1 -->
+</testng-results>

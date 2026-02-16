@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ParaBankV1]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="BankingAppIE Test(failed)">
+    <parameter name="browser" value="ie"/>
+    <classes>
+      <class name="ParaBank.testCases.TC_RegistrationTest_V1">
+        <methods>
+          <include name="TearDown"/>
+          <include name="Setup"/>
+          <include name="RegistrationTest"/>
+        </methods>
+      </class> <!-- ParaBank.testCases.TC_RegistrationTest_V1 -->
+      <class name="ParaBank.testCases.TC_LoginTest_V1">
+        <methods>
+          <include name="LoginVerification"/>
+          <include name="TearDown"/>
+          <include name="Setup"/>
+        </methods>
+      </class> <!-- ParaBank.testCases.TC_LoginTest_V1 -->
+    </classes>
+  </test> <!-- BankingAppIE Test(failed) -->
+</suite> <!-- Failed suite [ParaBankV1] -->
